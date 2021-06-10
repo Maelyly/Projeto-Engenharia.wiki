@@ -29,8 +29,8 @@ Histórias de usuário
 7. Como usuário eu gostaria de ter um relatório geral;
 > 7.1 - Mensal;
 > 7.2 - Anual;
-8. - Como usuário eu gostaria de controlar a quantidade de produtos consumidos;
-9. - Como usuário eu gostaria de impor limites para os gastos;
+8. Como usuário eu gostaria de controlar a quantidade de produtos consumidos;
+9. Como usuário eu gostaria de impor limites para os gastos;
 > 9.1 - Semanal;
 > 9.2 - Mensal;
 > 9.3 - Anual;
