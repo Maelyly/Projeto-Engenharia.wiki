@@ -14,24 +14,24 @@ A cliente disse que as funcionalidades necessárias são adicionar produtos na l
 
 Histórias de usuário
 
-1- Como usuário eu preciso me cadastrar no site;
-2- Como usuário eu gostaria de cadastrar minha lista de compras;
-3- Como usuário eu gostaria de editar minha lista;
-4- Como usuário eu gostaria que para cada lista cadastrada, eu recebesse um cálculo do valor total dela;
-5- Como usuário eu preciso me logar em minha conta para adicionar editores na minha lista; 
-6- Como usuário eu gostaria de ter um relatório das minhas despesas por categorias;
+1. Como usuário eu preciso me cadastrar no site;
+2. Como usuário eu gostaria de cadastrar minha lista de compras;
+3. Como usuário eu gostaria de editar minha lista;
+4. Como usuário eu gostaria que para cada lista cadastrada, eu recebesse um cálculo do valor total dela;
+5. Como usuário eu preciso me logar em minha conta para adicionar editores na minha lista; 
+6. Como usuário eu gostaria de ter um relatório das minhas despesas por categorias;
 6.1 - Produtos de limpeza;
 6.2 - Padaria;
 6.3 - Alimentação geral;
 6.4 - Bebidas;
 6.5 - Frutas e verduras;
 6.6 - Produtos de higiene;
-7- Como usuário eu gostaria de ter um relatório geral;
+7. Como usuário eu gostaria de ter um relatório geral;
 7.1 - Mensal;
 7.2 - Anual;
-8- Como usuário eu gostaria de controlar a quantidade de produtos consumidos;
-9- Como usuário eu gostaria de impor limites para os gastos;
+8. - Como usuário eu gostaria de controlar a quantidade de produtos consumidos;
+9. - Como usuário eu gostaria de impor limites para os gastos;
 9.1 - Semanal;
 9.2 - Mensal;
 9.3 - Anual;
-10- Como usuário eu gostaria de acessar as listas de despesas offline;
+10. Como usuário eu gostaria de acessar as listas de despesas offline;
