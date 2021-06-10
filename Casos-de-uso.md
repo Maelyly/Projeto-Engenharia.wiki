@@ -14,8 +14,8 @@ Fluxo de eventos principal
 
 Fluxos Alternativos 
 [FA01] Fluxo Alternativo 01 
-2a. Se o nome é inválido, ou já existe usuário cadastrado com o mesmo login, o sistema pede outro nome. 
-4a. Se a senha é inválida o sistema pede outra senha. 
+* 2a. Se o nome é inválido, ou já existe usuário cadastrado com o mesmo login, o sistema pede outro nome. 
+* 4a. Se a senha é inválida o sistema pede outra senha. 
  
 
 
@@ -32,7 +32,7 @@ Fluxo de eventos principal
 
 Fluxos Alternativos 
 [FA02] Fluxo Alternativo 02 
-3a. Se o login e a senha não estão de acordo com os dados salvos no sistema, o sistema pede para o usuário inserir novamente. 
+* 3a. Se o login e a senha não estão de acordo com os dados salvos no sistema, o sistema pede para o usuário inserir novamente. 
 
  
 
@@ -53,10 +53,10 @@ Fluxo de eventos principal
 
 Fluxos Alternativos 
 [FA03] Fluxo Alternativo 03 
-1a. Se o usuário quiser editar a lista, ele pode remover os produtos; 
-5a. Se a data for inválida, o sistema pede para o usuário informar novamente; 
-6a. Caso o usuário possua desconto em algum produto, o sistema pede para o usuário informar quanto é o desconto e em qual/quais produto(s); 
-6b. Usuário informa o desconto no(s) produto(s); 
+* 1a. Se o usuário quiser editar a lista, ele pode remover os produtos; 
+* 5a. Se a data for inválida, o sistema pede para o usuário informar novamente; 
+* 6a. Caso o usuário possua desconto em algum produto, o sistema pede para o usuário informar quanto é o desconto e em qual/quais produto(s); 
+* 6b. Usuário informa o desconto no(s) produto(s); 
 
  
 
