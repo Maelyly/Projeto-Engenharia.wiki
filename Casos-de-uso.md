@@ -26,7 +26,7 @@ Fluxos Alternativos
 
 Fluxo de eventos principal 
 1. Usuário insere o login; 
-2. Usuário inseres a senha; 
+2. Usuário insere a senha; 
 3. Sistema verifica os dados [3a]; 
 4. Sistema mostra as informações da conta; 
 
@@ -43,20 +43,22 @@ Fluxos Alternativos
 
 Fluxo de eventos principal 
 1. Usuário adiciona os produtos na lista [1a]; 
-2. Sistema pede pro usuário informar a qual categoria aquele produto pertence; 
-3. Usuário informa as categorias dos produtos; 
-4. Sistema pede pro usuário informar a data em que as compras foram realizadas; 
-5. Usuário informa a data [5a]; 
-6. Sistema pergunta se o usuário possui algum desconto [6a] [6b]; 
-7. Sistema calcula o gasto com os produtos; 
-8. Sistema armazena e salva as informações; 
+2. Sistema pede pro usuário informar o preço dos produtos; 
+3. Usuário informa o preço dos produtos; 
+4. Sistema pede pro usuário informar a qual categoria aquele produto pertence; 
+5. Usuário informa as categorias dos produtos; 
+6. Sistema pede pro usuário informar a data em que as compras foram realizadas; 
+7. Usuário informa a data [7a]; 
+8. Sistema pergunta se o usuário possui algum desconto [8a] [8b]; 
+9. Sistema calcula o gasto com os produtos; 
+10. Sistema armazena e salva as informações; 
 
 Fluxos Alternativos 
 [FA03] Fluxo Alternativo 03 
 * 1a. Se o usuário quiser editar a lista, ele pode remover os produtos; 
-* 5a. Se a data for inválida, o sistema pede para o usuário informar novamente; 
-* 6a. Caso o usuário possua desconto em algum produto, o sistema pede para o usuário informar quanto é o desconto e em qual/quais produto(s); 
-* 6b. Usuário informa o desconto no(s) produto(s); 
+* 7a. Se a data for inválida, o sistema pede para o usuário informar novamente; 
+* 8a. Caso o usuário possua desconto em algum produto, o sistema pede para o usuário informar quanto é o desconto e em qual/quais produto(s); 
+* 8b. Usuário informa o desconto no(s) produto(s); 
 
  
 
